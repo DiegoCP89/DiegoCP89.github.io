@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+---
+
+<BaseLayout title="Diego Cruz Pereira | Desarrollador Full-Stack" description="Desarrollador Full-Stack en transición de carrera. Python, TypeScript, React.">
+  <Header />
+
+  <!-- Hero -->
+  <section class="bg-sf-light">
+    <div class="max-w-7xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-12">
+      <div class="flex-1">
+        <h1 class="text-5xl font-bold text-sf-navy mb-4">Desarrollador Full-Stack</h1>
+        <p class="text-xl font-medium text-sf-navy mb-4">Python • TypeScript • React</p>
+        <p class="text-lg text-gray-700 mb-6">
+          En transición de más de 10 años en el Poder Judicial brasileño al desarrollo de software.
+        </p>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#projects" class="inline-block bg-sf-blue text-white px-8 py-3 rounded-lg font-semibold hover:bg-sf-blue-bright transition-colors">
+            Ver Proyectos
+          </a>
+          <a href="/Diego-Cruz-Pereira-CV.pdf" download class="inline-block border-2 border-sf-blue text-sf-blue px-8 py-3 rounded-lg font-semibold hover:bg-sf-blue hover:text-white transition-colors">
+            Descargar CV
+          </a>
+          <span class="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-700 border border-emerald-200 px-4 py-2 rounded-full text-sm font-medium">
+            <span class="w-2 h-2 bg-emerald-500 rounded-full"></span>
+            Abierto a remoto
+          </span>
+        </div>
+      </div>
+      <div class="flex-shrink-0">
+        <img src="/profile.jpg" alt="Diego Cruz Pereira" class="w-72 h-72 rounded-full object-cover border-4 border-sf-blue" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-sf-navy mb-10">Proyectos Destacados</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <a href="https://github.com/DiegoCP89/spendwise" target="_blank" class="border border-sf-gray rounded-xl p-6 hover:shadow-lg hover:border-sf-blue transition-all">
+          <h3 class="text-xl font-bold text-sf-navy mb-2">SpendWise</h3>
+          <p class="text-gray-600">Rastreador de gastos personales full-stack con React, FastAPI, PostgreSQL y JWT.</p>
+        </a>
+        <a href="https://github.com/DiegoCP89/lead-management-automation-n8n" target="_blank" class="border border-sf-gray rounded-xl p-6 hover:shadow-lg hover:border-sf-blue transition-all">
+          <h3 class="text-xl font-bold text-sf-navy mb-2">Lead Management</h3>
+          <p class="text-gray-600">Automatización n8n para captura, validación, puntuación y almacenamiento de leads en PostgreSQL.</p>
+        </a>
+        <a href="https://github.com/DiegoCP89/share-help" target="_blank" class="border border-sf-gray rounded-xl p-6 hover:shadow-lg hover:border-sf-blue transition-all">
+          <h3 class="text-xl font-bold text-sf-navy mb-2">Share Help</h3>
+          <p class="text-gray-600">Plataforma de tecnología cívica para coordinación de ayuda en desastres y asignación de recursos.</p>
+        </a>
+        <a href="https://github.com/DiegoCP89/telegram-class-notice-bot" target="_blank" class="border border-sf-gray rounded-xl p-6 hover:shadow-lg hover:border-sf-blue transition-all">
+          <h3 class="text-xl font-bold text-sf-navy mb-2">Telegram Class Bot</h3>
+          <p class="text-gray-600">Bot en Python en Telegram para que profesores se comuniquen con representantes de clase.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-sf-light py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-sf-navy mb-6">Acerca de</h2>
+      <div class="text-lg text-gray-700 space-y-5 leading-relaxed mb-4">
+        <p>Hola, mi nombre es Diego. Después de más de 10 años como servidor público en el Poder Judicial brasileño, estoy en transición hacia el desarrollo full-stack, con enfoque en Python, TypeScript y React.</p>
+        <p>Busco comprender profundamente las reglas de negocio y aplicar buenas prácticas de ingeniería de software, evaluando trade-offs arquitectónicos para entregar soluciones sólidas. Utilizo la inteligencia artificial como herramienta de aprendizaje y aceleración en el desarrollo.</p>
+        <p>Estudiante de Análisis y Desarrollo de Sistemas en Fatec Franca. Abierto a oportunidades remotas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-sf-navy mb-8">Habilidades y Certificaciones</h2>
+      <div class="grid lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2">
+          <h3 class="text-xl font-semibold mb-4">Stack Principal</h3>
+          <div class="flex flex-wrap gap-2 mb-8">
+            <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+            <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+            <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+          </div>
+          <h3 class="text-xl font-semibold mb-4">También explorando</h3>
+          <div class="flex flex-wrap gap-2">
+            <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Golang" />
+            <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+            <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+            <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+            <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+            <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+            <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+          </div>
+        </div>
+        <div class="bg-sf-light border border-sf-blue rounded-xl p-6 flex flex-col items-center text-center">
+          <h3 class="text-xl font-semibold mb-4">Certificaciones</h3>
+          <div class="flex flex-col gap-3 items-center">
+            <img src="https://img.shields.io/badge/Azure_Data_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Data Fundamentals" />
+            <img src="https://img.shields.io/badge/GitHub_Foundations-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Foundations" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-sf-navy text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-2xl font-bold mb-6">Ponte en contacto</h2>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="https://www.linkedin.com/in/diegocp89/" target="_blank">
+          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        </a>
+        <a href="https://github.com/DiegoCP89" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        </a>
+        <a href="mailto:diego120689@gmail.com">
+          <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+        </a>
+      </div>
+    </div>
+  </footer>
+</BaseLayout>

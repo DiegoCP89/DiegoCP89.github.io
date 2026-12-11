@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sf-blue: #0176D3;
+  --color-sf-blue-bright: #1B96FF;
+  --color-sf-cloud: #00A1E0;
+  --color-sf-navy: #032D60;
+  --color-sf-navy-dark: #001639;
+  --color-sf-light: #EAF5FE;
+  --color-sf-gray: #F3F3F3;
+}

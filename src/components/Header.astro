@@ -1,0 +1,66 @@
+---
+const locale = Astro.currentLocale || 'en';
+
+const translations = {
+  en: {
+    projects: "Projects",
+    about: "About",
+    skills: "Skills",
+    contact: "Contact",
+  },
+  pt: {
+    projects: "Projetos",
+    about: "Sobre",
+    skills: "Habilidades",
+    contact: "Contato",
+  },
+  es: {
+    projects: "Proyectos",
+    about: "Acerca de",
+    skills: "Habilidades",
+    contact: "Contacto",
+  },
+};
+
+const t = translations[locale] || translations.en;
+
+const nav = [
+  { href: "#projects", label: t.projects },
+  { href: "#about", label: t.about },
+  { href: "#skills", label: t.skills },
+  { href: "#contact", label: t.contact },
+];
+
+const langLinks = [
+  { code: "en", href: "/", label: "EN" },
+  { code: "pt", href: "/pt/", label: "PT" },
+  { code: "es", href: "/es/", label: "ES" },
+];
+---
+
+<header class="sticky top-0 z-50 bg-white border-b border-sf-gray">
+  <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+    <a href={locale === 'en' ? '/' : `/${locale}/`} class="text-2xl font-bold text-sf-navy">
+      Diego Cruz Pereira
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8">
+      {nav.map(item => (
+        <a href={item.href} class="text-sf-navy hover:text-sf-blue transition-colors">
+          {item.label}
+        </a>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-4 text-sm font-medium">
+      {langLinks.map(lang => (
+        <a
+          href={lang.href}
+          class={lang.code === locale ? "text-sf-blue font-semibold" : "text-sf-navy hover:text-sf-blue"}
+        >
+          {lang.label}
+        </a>
+      ))}
+    </div>
+  </div>
+</header>
